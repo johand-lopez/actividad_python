@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Fuente Dataset &#8212; My sample book</title>
+    <title>Inicio &#8212; My sample book</title>
   
   
   
@@ -32,7 +32,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
     <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css?v=6644e6bb" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
   
@@ -62,8 +62,7 @@
     <script>DOCUMENTATION_OPTIONS.pagename = 'notebooks';</script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
-    <link rel="next" title="Notebooks with MyST Markdown" href="markdown-notebooks.html" />
-    <link rel="prev" title="Markdown Files" href="markdown.html" />
+    <link rel="prev" title="Actividad #1: Análisis Exploratorio y Modelado de Costos de Seguros Médicos" href="intro.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   </head>
@@ -182,13 +181,7 @@
             </li>
         </ul>
         <ul class="current nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="markdown.html">Markdown Files</a></li>
-<li class="toctree-l1 current active"><a class="current reference internal" href="#">Fuente Dataset</a></li>
-
-
-
-
-<li class="toctree-l1"><a class="reference internal" href="markdown-notebooks.html">Notebooks with MyST Markdown</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Inicio</a></li>
 </ul>
 
     </div>
@@ -374,7 +367,7 @@ document.write(`
               
 
 <div id="jb-print-docs-body" class="onlyprint">
-    <h1>Fuente Dataset</h1>
+    <h1>Inicio</h1>
     <!-- Table of contents -->
     <div id="print-main-content">
         <div id="jb-print-toc">
@@ -384,66 +377,74 @@ document.write(`
             </div>
             <nav aria-label="Page">
                 <ul class="visible nav section-nav flex-column">
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#">Fuente Dataset</a></li>
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#carga-y-exploracion">Carga y exploración</a><ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#importamos-la-base-de-datos">Importamos la base de datos</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#identificamos-las-primeras-y-ultimas-filas">Identificamos las primeras y ultimas filas</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#nombre-de-variables-y-tipos-de-datos">Nombre de variables y tipos de datos</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#datos-faltantes">Datos faltantes</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#valores-unicos">Valores unicos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#fuente-dataset">Fuente Dataset</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#librerias">Librerias</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#carga-y-exploracion">Carga y exploración</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#importamos-la-base-de-datos">Importamos la base de datos</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#identificamos-las-primeras-y-ultimas-filas">Identificamos las primeras y ultimas filas</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#nombre-de-variables-y-tipos-de-datos">Nombre de variables y tipos de datos</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#datos-faltantes">Datos faltantes</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#valores-unicos">Valores unicos</a></li>
 </ul>
 </li>
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#analisis-descriptivo-eda">Análisis descriptivo (EDA)</a><ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#resumen-de-varaibles-numericas">resumen de varaibles numericas</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretacion-de-los-resultados-numericos">Interpretación de los Resultados Numéricos</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#age-edad"><strong>Age (Edad)</strong></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#bmi-indice-de-masa-corporal"><strong>BMI (Índice de Masa Corporal)</strong></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#children-numero-de-hijos"><strong>Children (Número de Hijos)</strong></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#charges-cargos-del-seguro"><strong>Charges (Cargos del Seguro)</strong></a></li>
-</ul>
-</li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#resumen-de-variables-categoricas">Resumen de variables categóricas</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#distribucion-por-sexo"><strong>1. Distribución por Sexo</strong></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#distribucion-por-habito-de-fumar"><strong>2. Distribución por Hábito de Fumar</strong></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#distribucion-por-region"><strong>3. Distribución por Región</strong></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#histogramas-de-charges-age-bmi">Histogramas de charges, age, bmi.</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretacion-de-los-histogramas">Interpretación de los Histogramas</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#histograma-de-charges-cargos-del-seguro">1. Histograma de <code class="docutils literal notranslate"><span class="pre">charges</span></code> (Cargos del Seguro)</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#histograma-de-age-edad">2. Histograma de <code class="docutils literal notranslate"><span class="pre">age</span></code> (Edad)</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#histograma-de-bmi-indice-de-masa-corporal">3. Histograma de <code class="docutils literal notranslate"><span class="pre">bmi</span></code> (Índice de Masa Corporal)</a></li>
-</ul>
-</li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#boxplots-de-charges-por-sex-smoker-region">Boxplots de charges por sex, smoker, region.</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cargos-por-sexo-sex"><strong>1. Cargos por Sexo (<code class="docutils literal notranslate"><span class="pre">sex</span></code>)</strong></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cargos-por-habito-de-fumar-smoker"><strong>2. Cargos por Hábito de Fumar (<code class="docutils literal notranslate"><span class="pre">smoker</span></code>)</strong></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cargos-por-region-region"><strong>3. Cargos por Región (<code class="docutils literal notranslate"><span class="pre">region</span></code>)</strong></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#scatterplots-bmi-vs-charges-colorear-por-smoker-age-vs-charges">Scatterplots: bmi vs charges (colorear por smoker), age vs charges.</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretacion-del-grafico-de-dispersion">Interpretación del Gráfico de Dispersión</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#relacion-entre-bmi-y-charges">Relación entre BMI y Charges</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#el-impacto-de-fumar">El Impacto de Fumar</a></li>
-</ul>
-</li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#conclusion">Conclusión</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#relacion-entre-edad-age-y-los-costos-del-seguro-charges">Relación entre edad (Age) y los costos del seguro (Charges).</a></li>
-</ul>
-</li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id1"><strong>Conclusión</strong></a></li>
-</ul>
-</li>
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#contrastacion-de-hipotesis">Contrastación de hipótesis</a><ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#prueba-de-levene-necesaria-para-usar-t-test">Prueba de Levene (Necesaria para usar t-test)</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#diferencias-en-cargos-segun-habito-de-fumar-t-test">Diferencias en cargos según hábito de fumar (t-test)</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#diferencias-de-cargos-entre-regiones-anova-con-tukey">Diferencias de cargos entre regiones (ANOVA con Tukey)</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretacion-de-los-resultados">Interpretación de los Resultados</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#analisis-de-varianza-anova">Análisis de Varianza (ANOVA)</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prueba-post-hoc-de-tukey">Prueba Post-Hoc de Tukey</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#analisis-descriptivo-eda">Análisis descriptivo (EDA)</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#resumen-de-variables-numericas">resumen de variables numericas</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretacion-de-los-resultados-numericos">Interpretación de los Resultados Numéricos</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#age-edad"><strong>Age (Edad)</strong></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#bmi-indice-de-masa-corporal"><strong>BMI (Índice de Masa Corporal)</strong></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#children-numero-de-hijos"><strong>Children (Número de Hijos)</strong></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#charges-cargos-del-seguro"><strong>Charges (Cargos del Seguro)</strong></a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#imputacion-en-python">Imputación en Python</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#resumen-de-variables-categoricas">Resumen de variables categóricas</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#distribucion-por-sexo">Distribución por Sexo</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#distribucion-por-habito-de-fumar">Distribución por Hábito de Fumar</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#distribucion-por-region">Distribución por Región</a></li>
 </ul>
-
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#histogramas-de-charges-age-bmi">Histogramas de charges, age, bmi.</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretacion-de-los-histogramas">Interpretación de los Histogramas</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#histograma-de-charges-cargos-del-seguro">Histograma de <code class="docutils literal notranslate"><span class="pre">charges</span></code> (Cargos del Seguro)</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#histograma-de-age-edad">Histograma de <code class="docutils literal notranslate"><span class="pre">age</span></code> (Edad)</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#histograma-de-bmi-indice-de-masa-corporal">Histograma de <code class="docutils literal notranslate"><span class="pre">bmi</span></code> (Índice de Masa Corporal)</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#boxplots-de-charges-por-sex-smoker-region">Boxplots de charges por sex, smoker, region.</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#cargos-por-sexo-sex">Cargos por Sexo (<code class="docutils literal notranslate"><span class="pre">sex</span></code>)</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#cargos-por-habito-de-fumar-smoker">Cargos por Hábito de Fumar (<code class="docutils literal notranslate"><span class="pre">smoker</span></code>)**</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#cargos-por-region-region">Cargos por Región (<code class="docutils literal notranslate"><span class="pre">region</span></code>)**</a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scatterplots-bmi-vs-charges-colorear-por-smoker-age-vs-charges">Scatterplots: bmi vs charges (colorear por smoker), age vs charges.</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretacion-del-grafico-de-dispersion">Interpretación del Gráfico de Dispersión</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#relacion-entre-bmi-y-charges">Relación entre BMI y Charges</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#el-impacto-de-fumar">El Impacto de Fumar</a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conclusion">Conclusión</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#relacion-entre-edad-age-y-los-costos-del-seguro-charges">Relación entre edad (Age) y los costos del seguro (Charges).</a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id1"><strong>Conclusión</strong></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#contrastacion-de-hipotesis">Contrastación de hipótesis</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prueba-de-levene-necesaria-para-usar-t-test">Prueba de Levene (Necesaria para usar t-test)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#diferencias-en-cargos-segun-habito-de-fumar-t-test">Diferencias en cargos según hábito de fumar (t-test)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#diferencias-de-cargos-entre-regiones-anova-con-tukey">Diferencias de cargos entre regiones (ANOVA con Tukey)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretacion-de-los-resultados">Interpretación de los Resultados</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#analisis-de-varianza-anova">Análisis de Varianza (ANOVA)</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#prueba-post-hoc-de-tukey">Prueba Post-Hoc de Tukey</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#imputacion-en-python">Imputación en Python</a></li>
+</ul>
             </nav>
         </div>
     </div>
@@ -454,9 +455,14 @@ document.write(`
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section id="fuente-dataset">
-<h1>Fuente Dataset<a class="headerlink" href="#fuente-dataset" title="Link to this heading">#</a></h1>
+  <section class="tex2jax_ignore mathjax_ignore" id="inicio">
+<h1>Inicio<a class="headerlink" href="#inicio" title="Link to this heading">#</a></h1>
+<section id="fuente-dataset">
+<h2>Fuente Dataset<a class="headerlink" href="#fuente-dataset" title="Link to this heading">#</a></h2>
 <p><a class="reference external" href="https://raw.githubusercontent.com/stedy/Machine-Learning-with-R-datasets/master/insurance.csv">https://raw.githubusercontent.com/stedy/Machine-Learning-with-R-datasets/master/insurance.csv</a></p>
+</section>
+<section id="librerias">
+<h2>Librerias<a class="headerlink" href="#librerias" title="Link to this heading">#</a></h2>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
@@ -478,9 +484,9 @@ document.write(`
 </div>
 </section>
 <section id="carga-y-exploracion">
-<h1>Carga y exploración<a class="headerlink" href="#carga-y-exploracion" title="Link to this heading">#</a></h1>
+<h2>Carga y exploración<a class="headerlink" href="#carga-y-exploracion" title="Link to this heading">#</a></h2>
 <section id="importamos-la-base-de-datos">
-<h2>Importamos la base de datos<a class="headerlink" href="#importamos-la-base-de-datos" title="Link to this heading">#</a></h2>
+<h3>Importamos la base de datos<a class="headerlink" href="#importamos-la-base-de-datos" title="Link to this heading">#</a></h3>
 <p>Cargamos la base de datos suministrada en el ejercicio para iniciar con los demas analisis relacionados.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -492,7 +498,7 @@ document.write(`
 </div>
 </section>
 <section id="identificamos-las-primeras-y-ultimas-filas">
-<h2>Identificamos las primeras y ultimas filas<a class="headerlink" href="#identificamos-las-primeras-y-ultimas-filas" title="Link to this heading">#</a></h2>
+<h3>Identificamos las primeras y ultimas filas<a class="headerlink" href="#identificamos-las-primeras-y-ultimas-filas" title="Link to this heading">#</a></h3>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df</span><span class="o">.</span><span class="n">head</span><span class="p">()</span>
@@ -673,7 +679,7 @@ document.write(`
 </div>
 </section>
 <section id="nombre-de-variables-y-tipos-de-datos">
-<h2>Nombre de variables y tipos de datos<a class="headerlink" href="#nombre-de-variables-y-tipos-de-datos" title="Link to this heading">#</a></h2>
+<h3>Nombre de variables y tipos de datos<a class="headerlink" href="#nombre-de-variables-y-tipos-de-datos" title="Link to this heading">#</a></h3>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Número de observaciones (filas):&quot;</span><span class="p">,</span> <span class="n">df</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
@@ -701,7 +707,7 @@ dtype: object
 <p>Vemos que contamos con dos variables de tipo entero (<code class="docutils literal notranslate"><span class="pre">age</span></code> y <code class="docutils literal notranslate"> <span class="pre">children</span></code>), dos variables de tipo decimal (<code class="docutils literal notranslate"><span class="pre">bmi</span></code> y <code class="docutils literal notranslate"><span class="pre">charges</span></code>) y tres variables de tipo objeto (<code class="docutils literal notranslate"><span class="pre">sex</span></code>, <code class="docutils literal notranslate"><span class="pre">smoker</span></code> y <code class="docutils literal notranslate"><span class="pre">region</span></code>).</p>
 </section>
 <section id="datos-faltantes">
-<h2>Datos faltantes<a class="headerlink" href="#datos-faltantes" title="Link to this heading">#</a></h2>
+<h3>Datos faltantes<a class="headerlink" href="#datos-faltantes" title="Link to this heading">#</a></h3>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
@@ -737,7 +743,7 @@ dtype: int64
 <p>Nuestro dataset no tiene valores faltantes, esto nos permite continuar con el análisis sin la necesidad de modificar o eliminar datos para manejar valores ausentes.</p>
 </section>
 <section id="valores-unicos">
-<h2>Valores unicos<a class="headerlink" href="#valores-unicos" title="Link to this heading">#</a></h2>
+<h3>Valores unicos<a class="headerlink" href="#valores-unicos" title="Link to this heading">#</a></h3>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df</span><span class="o">.</span><span class="n">nunique</span><span class="p">()</span>
@@ -760,9 +766,9 @@ dtype: int64
 </section>
 </section>
 <section id="analisis-descriptivo-eda">
-<h1>Análisis descriptivo (EDA)<a class="headerlink" href="#analisis-descriptivo-eda" title="Link to this heading">#</a></h1>
-<section id="resumen-de-varaibles-numericas">
-<h2>resumen de varaibles numericas<a class="headerlink" href="#resumen-de-varaibles-numericas" title="Link to this heading">#</a></h2>
+<h2>Análisis descriptivo (EDA)<a class="headerlink" href="#analisis-descriptivo-eda" title="Link to this heading">#</a></h2>
+<section id="resumen-de-variables-numericas">
+<h3>resumen de variables numericas<a class="headerlink" href="#resumen-de-variables-numericas" title="Link to this heading">#</a></h3>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">tabla_numericas</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">describe</span><span class="p">()</span><span class="o">.</span><span class="n">T</span><span class="p">[</span>
@@ -835,12 +841,11 @@ dtype: int64
 </table>
 </div></div></div>
 </div>
-</section>
 <section id="interpretacion-de-los-resultados-numericos">
-<h2>Interpretación de los Resultados Numéricos<a class="headerlink" href="#interpretacion-de-los-resultados-numericos" title="Link to this heading">#</a></h2>
+<h4>Interpretación de los Resultados Numéricos<a class="headerlink" href="#interpretacion-de-los-resultados-numericos" title="Link to this heading">#</a></h4>
 <p>La tabla muestra las estadísticas descriptivas clave para las variables numéricas de tu dataset. A continuación, se detalla la interpretación de cada una de ellas:</p>
 <section id="age-edad">
-<h3><strong>Age (Edad)</strong><a class="headerlink" href="#age-edad" title="Link to this heading">#</a></h3>
+<h5><strong>Age (Edad)</strong><a class="headerlink" href="#age-edad" title="Link to this heading">#</a></h5>
 <ul class="simple">
 <li><p><strong>Media (mean):</strong> La edad promedio en el dataset es de aproximadamente <strong>39.2 años</strong>.</p></li>
 <li><p><strong>Mediana (median):</strong> La mediana es <strong>39 años</strong>. Dado que la media y la mediana son muy cercanas, esto sugiere que la distribución de la edad es bastante <strong>simétrica</strong>, sin la presencia de valores extremos (outliers) que la sesguen significativamente.</p></li>
@@ -850,7 +855,7 @@ dtype: int64
 </ul>
 </section>
 <section id="bmi-indice-de-masa-corporal">
-<h3><strong>BMI (Índice de Masa Corporal)</strong><a class="headerlink" href="#bmi-indice-de-masa-corporal" title="Link to this heading">#</a></h3>
+<h5><strong>BMI (Índice de Masa Corporal)</strong><a class="headerlink" href="#bmi-indice-de-masa-corporal" title="Link to this heading">#</a></h5>
 <ul class="simple">
 <li><p><strong>Media (mean):</strong> El BMI promedio es de aproximadamente <strong>30.66</strong>.</p></li>
 <li><p><strong>Mediana (median):</strong> La mediana es <strong>30.40</strong>.</p></li>
@@ -861,7 +866,7 @@ dtype: int64
 </ul>
 </section>
 <section id="children-numero-de-hijos">
-<h3><strong>Children (Número de Hijos)</strong><a class="headerlink" href="#children-numero-de-hijos" title="Link to this heading">#</a></h3>
+<h5><strong>Children (Número de Hijos)</strong><a class="headerlink" href="#children-numero-de-hijos" title="Link to this heading">#</a></h5>
 <ul class="simple">
 <li><p><strong>Media (mean):</strong> El número promedio de hijos es de aproximadamente <strong>1.09</strong>. Esto indica que la mayoría de los individuos tienen uno o ningún hijo, ya que es una variable discreta.</p></li>
 <li><p><strong>Mediana (median):</strong> La mediana es <strong>1.0</strong>.</p></li>
@@ -871,7 +876,7 @@ dtype: int64
 </ul>
 </section>
 <section id="charges-cargos-del-seguro">
-<h3><strong>Charges (Cargos del Seguro)</strong><a class="headerlink" href="#charges-cargos-del-seguro" title="Link to this heading">#</a></h3>
+<h5><strong>Charges (Cargos del Seguro)</strong><a class="headerlink" href="#charges-cargos-del-seguro" title="Link to this heading">#</a></h5>
 <ul class="simple">
 <li><p><strong>Media (mean):</strong> El costo promedio del seguro es de aproximadamente <strong>$13,270.42</strong>.</p></li>
 <li><p><strong>Mediana (median):</strong> La mediana es de <strong>$9,382.03</strong>.</p></li>
@@ -882,8 +887,9 @@ dtype: int64
 </ul>
 </section>
 </section>
+</section>
 <section id="resumen-de-variables-categoricas">
-<h2>Resumen de variables categóricas<a class="headerlink" href="#resumen-de-variables-categoricas" title="Link to this heading">#</a></h2>
+<h3>Resumen de variables categóricas<a class="headerlink" href="#resumen-de-variables-categoricas" title="Link to this heading">#</a></h3>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">tabla_categoricas</span> <span class="o">=</span> <span class="p">{}</span>
@@ -1031,9 +1037,8 @@ dtype: int64
 </table>
 </div></div></div>
 </div>
-</section>
 <section id="distribucion-por-sexo">
-<h2><strong>1. Distribución por Sexo</strong><a class="headerlink" href="#distribucion-por-sexo" title="Link to this heading">#</a></h2>
+<h4>Distribución por Sexo<a class="headerlink" href="#distribucion-por-sexo" title="Link to this heading">#</a></h4>
 <p>La tabla de sexo muestra una distribución casi perfectamente equilibrada entre hombres y mujeres.</p>
 <ul class="simple">
 <li><p><strong>Hombres (<code class="docutils literal notranslate"><span class="pre">male</span></code>):</strong> Representan el <strong>50.52%</strong> del total de la muestra, con 676 individuos.</p></li>
@@ -1041,7 +1046,7 @@ dtype: int64
 </ul>
 </section>
 <section id="distribucion-por-habito-de-fumar">
-<h2><strong>2. Distribución por Hábito de Fumar</strong><a class="headerlink" href="#distribucion-por-habito-de-fumar" title="Link to this heading">#</a></h2>
+<h4>Distribución por Hábito de Fumar<a class="headerlink" href="#distribucion-por-habito-de-fumar" title="Link to this heading">#</a></h4>
 <p>La tabla de <code class="docutils literal notranslate"><span class="pre">smoker</span></code> revela una clara asimetría en el hábito de fumar.</p>
 <ul class="simple">
 <li><p><strong>No fumadores (<code class="docutils literal notranslate"><span class="pre">no</span></code>):</strong> Constituyen la gran mayoría de la muestra, con <strong>79.52%</strong> (1064 individuos).</p></li>
@@ -1049,15 +1054,16 @@ dtype: int64
 </ul>
 </section>
 <section id="distribucion-por-region">
-<h2><strong>3. Distribución por Región</strong><a class="headerlink" href="#distribucion-por-region" title="Link to this heading">#</a></h2>
+<h4>Distribución por Región<a class="headerlink" href="#distribucion-por-region" title="Link to this heading">#</a></h4>
 <p>La tabla de <code class="docutils literal notranslate"><span class="pre">region</span></code> muestra cómo se distribuyen los individuos en las cuatro regiones.</p>
 <ul class="simple">
 <li><p><strong>Sureste (<code class="docutils literal notranslate"><span class="pre">southeast</span></code>):</strong> Es la región con mayor cantidad de individuos, con <strong>27.20%</strong>.</p></li>
 <li><p><strong>Suroeste (<code class="docutils literal notranslate"><span class="pre">southwest</span></code>), Noroeste (<code class="docutils literal notranslate"><span class="pre">northwest</span></code>) y Noreste (<code class="docutils literal notranslate"><span class="pre">northeast</span></code>):</strong> Estas tres regiones tienen una distribución muy similar, con porcentajes que varían entre el <strong>24.22% y 24.29%</strong>.</p></li>
 </ul>
 </section>
+</section>
 <section id="histogramas-de-charges-age-bmi">
-<h2>Histogramas de charges, age, bmi.<a class="headerlink" href="#histogramas-de-charges-age-bmi" title="Link to this heading">#</a></h2>
+<h3>Histogramas de charges, age, bmi.<a class="headerlink" href="#histogramas-de-charges-age-bmi" title="Link to this heading">#</a></h3>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">variables</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;charges&quot;</span><span class="p">,</span> <span class="s2">&quot;age&quot;</span><span class="p">,</span> <span class="s2">&quot;bmi&quot;</span><span class="p">]</span>
@@ -1093,11 +1099,10 @@ c:\Users\johan\miniconda3\envs\ml_venv\lib\site-packages\seaborn\_oldcore.py:111
 <img alt="_images/d118dbc5ff5d4c3460449e9841371c8ec335285acbd2b52def20179b3d8bc7e4.png" src="_images/d118dbc5ff5d4c3460449e9841371c8ec335285acbd2b52def20179b3d8bc7e4.png" />
 </div>
 </div>
-</section>
 <section id="interpretacion-de-los-histogramas">
-<h2>Interpretación de los Histogramas<a class="headerlink" href="#interpretacion-de-los-histogramas" title="Link to this heading">#</a></h2>
+<h4>Interpretación de los Histogramas<a class="headerlink" href="#interpretacion-de-los-histogramas" title="Link to this heading">#</a></h4>
 <section id="histograma-de-charges-cargos-del-seguro">
-<h3>1. Histograma de <code class="docutils literal notranslate"><span class="pre">charges</span></code> (Cargos del Seguro)<a class="headerlink" href="#histograma-de-charges-cargos-del-seguro" title="Link to this heading">#</a></h3>
+<h5>Histograma de <code class="docutils literal notranslate"><span class="pre">charges</span></code> (Cargos del Seguro)<a class="headerlink" href="#histograma-de-charges-cargos-del-seguro" title="Link to this heading">#</a></h5>
 <ul class="simple">
 <li><p><strong>Forma de la Distribución:</strong> La gráfica muestra una <strong>fuerte asimetría positiva</strong> o sesgo hacia la derecha. La mayoría de los datos se concentran en el rango de costos más bajos (0 a 10,000 USD), con una larga “cola” que se extiende hacia la derecha, indicando que hay una minoría de individuos con costos de seguro muy elevados.</p></li>
 <li><p><strong>Asimetría (Skewness):</strong> El valor de <strong>1.51</strong> confirma visualmente la asimetría positiva. Un valor mayor que 1 generalmente se considera altamente sesgado.</p></li>
@@ -1105,7 +1110,7 @@ c:\Users\johan\miniconda3\envs\ml_venv\lib\site-packages\seaborn\_oldcore.py:111
 </ul>
 </section>
 <section id="histograma-de-age-edad">
-<h3>2. Histograma de <code class="docutils literal notranslate"><span class="pre">age</span></code> (Edad)<a class="headerlink" href="#histograma-de-age-edad" title="Link to this heading">#</a></h3>
+<h5>Histograma de <code class="docutils literal notranslate"><span class="pre">age</span></code> (Edad)<a class="headerlink" href="#histograma-de-age-edad" title="Link to this heading">#</a></h5>
 <ul class="simple">
 <li><p><strong>Forma de la Distribución:</strong> La gráfica de edad es relativamente <strong>uniforme</strong>. No hay una concentración clara de datos en una sola parte del gráfico; en cambio, la frecuencia de individuos es similar en todos los rangos de edad, desde los 18 hasta los 64 años.</p></li>
 <li><p><strong>Asimetría (Skewness):</strong> El valor de <strong>0.06</strong> es muy cercano a cero, lo que indica que la distribución es casi <strong>perfectamente simétrica</strong>, sin un sesgo significativo hacia la derecha o la izquierda.</p></li>
@@ -1113,7 +1118,7 @@ c:\Users\johan\miniconda3\envs\ml_venv\lib\site-packages\seaborn\_oldcore.py:111
 </ul>
 </section>
 <section id="histograma-de-bmi-indice-de-masa-corporal">
-<h3>3. Histograma de <code class="docutils literal notranslate"><span class="pre">bmi</span></code> (Índice de Masa Corporal)<a class="headerlink" href="#histograma-de-bmi-indice-de-masa-corporal" title="Link to this heading">#</a></h3>
+<h5>Histograma de <code class="docutils literal notranslate"><span class="pre">bmi</span></code> (Índice de Masa Corporal)<a class="headerlink" href="#histograma-de-bmi-indice-de-masa-corporal" title="Link to this heading">#</a></h5>
 <ul class="simple">
 <li><p><strong>Forma de la Distribución:</strong> La distribución del BMI es <strong>casi normal</strong>, con una forma de campana. La mayoría de los individuos se agrupan alrededor del centro (aproximadamente entre 25 y 35), y la frecuencia disminuye a medida que los valores se alejan de la media en ambas direcciones.</p></li>
 <li><p><strong>Asimetría (Skewness):</strong> El valor de <strong>0.28</strong> es cercano a cero, lo que indica que la distribución es <strong>casi simétrica</strong>, aunque con un ligero sesgo a la derecha. Esto significa que hay un poco más de individuos con un BMI ligeramente superior a la media que con uno inferior.</p></li>
@@ -1121,8 +1126,9 @@ c:\Users\johan\miniconda3\envs\ml_venv\lib\site-packages\seaborn\_oldcore.py:111
 </ul>
 </section>
 </section>
+</section>
 <section id="boxplots-de-charges-por-sex-smoker-region">
-<h2>Boxplots de charges por sex, smoker, region.<a class="headerlink" href="#boxplots-de-charges-por-sex-smoker-region" title="Link to this heading">#</a></h2>
+<h3>Boxplots de charges por sex, smoker, region.<a class="headerlink" href="#boxplots-de-charges-por-sex-smoker-region" title="Link to this heading">#</a></h3>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">custom_boxplot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="n">data</span><span class="p">,</span> <span class="n">ax</span><span class="p">,</span> <span class="n">title</span><span class="p">):</span>
@@ -1150,9 +1156,8 @@ c:\Users\johan\miniconda3\envs\ml_venv\lib\site-packages\seaborn\_oldcore.py:111
 <img alt="_images/04232651b3cfa3cbea21ab7e85ed1927d448658c9f20d9a6f3187ff21e71ac2c.png" src="_images/04232651b3cfa3cbea21ab7e85ed1927d448658c9f20d9a6f3187ff21e71ac2c.png" />
 </div>
 </div>
-</section>
 <section id="cargos-por-sexo-sex">
-<h2><strong>1. Cargos por Sexo (<code class="docutils literal notranslate"><span class="pre">sex</span></code>)</strong><a class="headerlink" href="#cargos-por-sexo-sex" title="Link to this heading">#</a></h2>
+<h4>Cargos por Sexo (<code class="docutils literal notranslate"><span class="pre">sex</span></code>)<a class="headerlink" href="#cargos-por-sexo-sex" title="Link to this heading">#</a></h4>
 <ul class="simple">
 <li><p><strong>Mediana:</strong> La línea roja en el interior de cada caja representa la mediana. Como se puede ver, la mediana de los costos del seguro es <strong>muy similar</strong> para ambos sexos.</p></li>
 <li><p><strong>Rango Intercuartílico (IQR):</strong> El tamaño de la caja (que va del primer al tercer cuartil) es un poco más grande para los hombres (<code class="docutils literal notranslate"><span class="pre">male</span></code>), lo que indica una <strong>mayor variabilidad</strong> en los costos del seguro en este grupo.</p></li>
@@ -1160,7 +1165,7 @@ c:\Users\johan\miniconda3\envs\ml_venv\lib\site-packages\seaborn\_oldcore.py:111
 </ul>
 </section>
 <section id="cargos-por-habito-de-fumar-smoker">
-<h2><strong>2. Cargos por Hábito de Fumar (<code class="docutils literal notranslate"><span class="pre">smoker</span></code>)</strong><a class="headerlink" href="#cargos-por-habito-de-fumar-smoker" title="Link to this heading">#</a></h2>
+<h4>Cargos por Hábito de Fumar (<code class="docutils literal notranslate"><span class="pre">smoker</span></code>)**<a class="headerlink" href="#cargos-por-habito-de-fumar-smoker" title="Link to this heading">#</a></h4>
 <ul class="simple">
 <li><p><strong>Mediana:</strong> Hay una <strong>diferencia abrumadora</strong> en las medianas. El costo mediano para los fumadores (<code class="docutils literal notranslate"><span class="pre">yes</span></code>) es drásticamente más alto que para los no fumadores (<code class="docutils literal notranslate"><span class="pre">no</span></code>). La caja de los fumadores comienza donde la de los no fumadores termina.</p></li>
 <li><p><strong>Rango y Dispersión:</strong> La caja de los fumadores es significativamente más grande que la de los no fumadores, lo que indica un rango de costos mucho más amplio y una mayor variabilidad.</p></li>
@@ -1168,7 +1173,7 @@ c:\Users\johan\miniconda3\envs\ml_venv\lib\site-packages\seaborn\_oldcore.py:111
 </ul>
 </section>
 <section id="cargos-por-region-region">
-<h2><strong>3. Cargos por Región (<code class="docutils literal notranslate"><span class="pre">region</span></code>)</strong><a class="headerlink" href="#cargos-por-region-region" title="Link to this heading">#</a></h2>
+<h4>Cargos por Región (<code class="docutils literal notranslate"><span class="pre">region</span></code>)**<a class="headerlink" href="#cargos-por-region-region" title="Link to this heading">#</a></h4>
 <ul class="simple">
 <li><p><strong>Mediana:</strong> Las medianas de los costos del seguro son <strong>muy similares</strong> en las cuatro regiones, con una leve variación. La mediana más alta parece estar en la región <code class="docutils literal notranslate"><span class="pre">southeast</span></code>.</p></li>
 <li><p><strong>Rango Intercuartílico (IQR):</strong> El rango de la caja es similar para <code class="docutils literal notranslate"><span class="pre">southwest</span></code>, <code class="docutils literal notranslate"><span class="pre">northwest</span></code>, y <code class="docutils literal notranslate"><span class="pre">northeast</span></code>. Sin embargo, la región <strong><code class="docutils literal notranslate"><span class="pre">southeast</span></code></strong> tiene una caja visiblemente más grande, lo que sugiere una <strong>mayor variabilidad</strong> en los costos del seguro en esa área.</p></li>
@@ -1176,8 +1181,9 @@ c:\Users\johan\miniconda3\envs\ml_venv\lib\site-packages\seaborn\_oldcore.py:111
 <li><p><strong>Conclusión:</strong> Como se demostró en tu análisis ANOVA anterior, no hay una diferencia drástica en los costos del seguro entre las regiones, excepto en el caso de la variabilidad, que es mayor en el sureste. La prueba de Tukey confirmó que solo había una diferencia significativa entre el sureste y el suroeste, lo que concuerda con la inspección visual de estos gráficos.</p></li>
 </ul>
 </section>
+</section>
 <section id="scatterplots-bmi-vs-charges-colorear-por-smoker-age-vs-charges">
-<h2>Scatterplots: bmi vs charges (colorear por smoker), age vs charges.<a class="headerlink" href="#scatterplots-bmi-vs-charges-colorear-por-smoker-age-vs-charges" title="Link to this heading">#</a></h2>
+<h3>Scatterplots: bmi vs charges (colorear por smoker), age vs charges.<a class="headerlink" href="#scatterplots-bmi-vs-charges-colorear-por-smoker-age-vs-charges" title="Link to this heading">#</a></h3>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span><span class="mi">6</span><span class="p">))</span>
@@ -1199,15 +1205,15 @@ c:\Users\johan\miniconda3\envs\ml_venv\lib\site-packages\seaborn\_oldcore.py:111
 </div>
 </section>
 <section id="interpretacion-del-grafico-de-dispersion">
-<h2>Interpretación del Gráfico de Dispersión<a class="headerlink" href="#interpretacion-del-grafico-de-dispersion" title="Link to this heading">#</a></h2>
+<h3>Interpretación del Gráfico de Dispersión<a class="headerlink" href="#interpretacion-del-grafico-de-dispersion" title="Link to this heading">#</a></h3>
 <section id="relacion-entre-bmi-y-charges">
-<h3>Relación entre BMI y Charges<a class="headerlink" href="#relacion-entre-bmi-y-charges" title="Link to this heading">#</a></h3>
+<h4>Relación entre BMI y Charges<a class="headerlink" href="#relacion-entre-bmi-y-charges" title="Link to this heading">#</a></h4>
 <ul class="simple">
 <li><p><strong>Sin considerar el hábito de fumar:</strong> A primera vista, la relación entre BMI y los costos del seguro parece <strong>débilmente positiva</strong>. A medida que el BMI aumenta, los costos del seguro tienden a aumentar, pero hay una dispersión significativa de los datos, lo que indica que el BMI por sí solo no es un predictor fuerte de los costos.</p></li>
 </ul>
 </section>
 <section id="el-impacto-de-fumar">
-<h3>El Impacto de Fumar<a class="headerlink" href="#el-impacto-de-fumar" title="Link to this heading">#</a></h3>
+<h4>El Impacto de Fumar<a class="headerlink" href="#el-impacto-de-fumar" title="Link to this heading">#</a></h4>
 <ul class="simple">
 <li><p><strong>Grupos distintos:</strong> Al colorear los puntos por el hábito de fumar, se observa claramente que los datos se dividen en <strong>dos grupos o clústeres</strong> muy distintos:</p>
 <ul>
@@ -1220,10 +1226,10 @@ c:\Users\johan\miniconda3\envs\ml_venv\lib\site-packages\seaborn\_oldcore.py:111
 </section>
 </section>
 <section id="conclusion">
-<h2>Conclusión<a class="headerlink" href="#conclusion" title="Link to this heading">#</a></h2>
+<h3>Conclusión<a class="headerlink" href="#conclusion" title="Link to this heading">#</a></h3>
 <p>El gráfico de dispersión confirma que el hábito de <strong>fumar es la variable más determinante en los costos del seguro</strong>, superando al BMI. La relación entre BMI y los cargos solo se vuelve evidente y más fuerte <strong>dentro del grupo de fumadores</strong>, donde un aumento de peso (medido por el BMI) parece exacerbar los costos del seguro ya altos. En contraste, para los no fumadores, el BMI tiene un impacto mucho menor en sus costos.</p>
 <section id="relacion-entre-edad-age-y-los-costos-del-seguro-charges">
-<h3>Relación entre edad (Age) y los costos del seguro (Charges).<a class="headerlink" href="#relacion-entre-edad-age-y-los-costos-del-seguro-charges" title="Link to this heading">#</a></h3>
+<h4>Relación entre edad (Age) y los costos del seguro (Charges).<a class="headerlink" href="#relacion-entre-edad-age-y-los-costos-del-seguro-charges" title="Link to this heading">#</a></h4>
 <ul class="simple">
 <li><p><strong>Relación general:</strong> A primera vista, se observa una <strong>relación positiva</strong> entre la edad y los cargos del seguro. A medida que la edad aumenta, los costos del seguro también tienden a incrementarse. Esto es lógico, ya que los riesgos de salud suelen aumentar con la edad.</p></li>
 <li><p><strong>Patrón de clústeres:</strong> La característica más notable del gráfico es que los datos no forman una única nube, sino que se agrupan en <strong>varias bandas o clústeres horizontales</strong>. Hay una banda principal en la parte inferior con los costos más bajos, y luego otras bandas más arriba con costos progresivamente más altos. Esto sugiere que hay una o más <strong>variables categóricas ocultas</strong> que están dividiendo a la población en diferentes niveles de riesgo, y por lo tanto, en diferentes niveles de costos.</p></li>
@@ -1233,14 +1239,14 @@ c:\Users\johan\miniconda3\envs\ml_venv\lib\site-packages\seaborn\_oldcore.py:111
 </section>
 </section>
 <section id="id1">
-<h2><strong>Conclusión</strong><a class="headerlink" href="#id1" title="Link to this heading">#</a></h2>
+<h3><strong>Conclusión</strong><a class="headerlink" href="#id1" title="Link to this heading">#</a></h3>
 <p>El diagrama de dispersión confirma una <strong>relación positiva entre la edad y los costos del seguro</strong>. Sin embargo, también revela que esta relación es más compleja de lo que parece, ya que la población se divide en distintos grupos con diferentes niveles de costos. La <strong>edad parece ser un factor que incrementa el costo dentro de cada grupo de riesgo</strong>, pero el nivel de riesgo en sí (alto vs. bajo) parece estar definido por otra variable, muy probablemente el hábito de fumar.</p>
 </section>
 </section>
 <section id="contrastacion-de-hipotesis">
-<h1>Contrastación de hipótesis<a class="headerlink" href="#contrastacion-de-hipotesis" title="Link to this heading">#</a></h1>
+<h2>Contrastación de hipótesis<a class="headerlink" href="#contrastacion-de-hipotesis" title="Link to this heading">#</a></h2>
 <section id="prueba-de-levene-necesaria-para-usar-t-test">
-<h2>Prueba de Levene (Necesaria para usar t-test)<a class="headerlink" href="#prueba-de-levene-necesaria-para-usar-t-test" title="Link to this heading">#</a></h2>
+<h3>Prueba de Levene (Necesaria para usar t-test)<a class="headerlink" href="#prueba-de-levene-necesaria-para-usar-t-test" title="Link to this heading">#</a></h3>
 <p>La prueba de Levene evalúa si las varianzas de dos o más grupos son significativamente diferentes.</p>
 <p>Hipótesis:</p>
 <ul class="simple">
@@ -1269,7 +1275,7 @@ Valor p de Levene: 1.559e-66
 <p>Como el P-Valor es menor que 0.05, rechazamos la hipótesis nula, por lo que las varianzas no son iguales (heterocedasticidad), esto nos indica que en la prueba t-test usaremos equal_var=False</p>
 </section>
 <section id="diferencias-en-cargos-segun-habito-de-fumar-t-test">
-<h2>Diferencias en cargos según hábito de fumar (t-test)<a class="headerlink" href="#diferencias-en-cargos-segun-habito-de-fumar-t-test" title="Link to this heading">#</a></h2>
+<h3>Diferencias en cargos según hábito de fumar (t-test)<a class="headerlink" href="#diferencias-en-cargos-segun-habito-de-fumar-t-test" title="Link to this heading">#</a></h3>
 <p>Para determinar si hay una diferencia significativa en los costos del seguro (‘charges’) entre fumadores y no fumadores (‘smoker’), usaremos una prueba t de Student para muestras independientes. Esta prueba es apropiada porque estamos comparando las medias de dos grupos distintos.</p>
 <p>Hipótesis:</p>
 <ul class="simple">
@@ -1298,7 +1304,7 @@ Valor p: 5.889e-103
 <p>Como el P-Valor es menor que 0.05, rechazamos la hipótesis nula, por lo que existe una diferencia significativa en los costos promedios del seguro entre fumadores y no fumadores.</p>
 </section>
 <section id="diferencias-de-cargos-entre-regiones-anova-con-tukey">
-<h2>Diferencias de cargos entre regiones (ANOVA con Tukey)<a class="headerlink" href="#diferencias-de-cargos-entre-regiones-anova-con-tukey" title="Link to this heading">#</a></h2>
+<h3>Diferencias de cargos entre regiones (ANOVA con Tukey)<a class="headerlink" href="#diferencias-de-cargos-entre-regiones-anova-con-tukey" title="Link to this heading">#</a></h3>
 <p>Para saber si hay diferencias significativas en los costos del seguro (‘charges’) entre las cuatro regiones (‘region’), usaremos un análisis de varianza (ANOVA). ANOVA es útil para comparar las medias de tres o más grupos.</p>
 <p>Hipótesis:</p>
 <ul class="simple">
@@ -1349,9 +1355,9 @@ southeast southwest -2388.4741 0.0477 -4760.5096  -16.4386   True
 </div>
 </section>
 <section id="interpretacion-de-los-resultados">
-<h2>Interpretación de los Resultados<a class="headerlink" href="#interpretacion-de-los-resultados" title="Link to this heading">#</a></h2>
+<h3>Interpretación de los Resultados<a class="headerlink" href="#interpretacion-de-los-resultados" title="Link to this heading">#</a></h3>
 <section id="analisis-de-varianza-anova">
-<h3>Análisis de Varianza (ANOVA)<a class="headerlink" href="#analisis-de-varianza-anova" title="Link to this heading">#</a></h3>
+<h4>Análisis de Varianza (ANOVA)<a class="headerlink" href="#analisis-de-varianza-anova" title="Link to this heading">#</a></h4>
 <p>La tabla ANOVA nos dice si existe una diferencia global significativa entre las medias de los costos del seguro en las cuatro regiones.</p>
 <ul class="simple">
 <li><p><strong>Valor <code class="docutils literal notranslate"><span class="pre">PR(&gt;F)</span></code> para <code class="docutils literal notranslate"><span class="pre">C(region)</span></code></strong>: <strong>0.030893</strong>.</p></li>
@@ -1359,7 +1365,7 @@ southeast southwest -2388.4741 0.0477 -4760.5096  -16.4386   True
 <p>Dado que este valor es menor que el nivel de significancia, podemos <strong>rechazar la hipótesis nula</strong>. por lo que hay una <strong>diferencia estadísticamente significativa</strong> en los costos promedio del seguro entre al menos dos de las regiones.</p>
 </section>
 <section id="prueba-post-hoc-de-tukey">
-<h3>Prueba Post-Hoc de Tukey<a class="headerlink" href="#prueba-post-hoc-de-tukey" title="Link to this heading">#</a></h3>
+<h4>Prueba Post-Hoc de Tukey<a class="headerlink" href="#prueba-post-hoc-de-tukey" title="Link to this heading">#</a></h4>
 <ul class="simple">
 <li><p><strong><code class="docutils literal notranslate"><span class="pre">northeast</span></code> vs. <code class="docutils literal notranslate"><span class="pre">northwest</span></code></strong>: El valor <code class="docutils literal notranslate"><span class="pre">p-adj</span></code> es 0.7245. Es mayor que 0.05 y <code class="docutils literal notranslate"><span class="pre">reject</span></code> es <code class="docutils literal notranslate"><span class="pre">False</span></code>. No hay una diferencia significativa.</p></li>
 <li><p><strong><code class="docutils literal notranslate"><span class="pre">northeast</span></code> vs. <code class="docutils literal notranslate"><span class="pre">southeast</span></code></strong>: El valor <code class="docutils literal notranslate"><span class="pre">p-adj</span></code> es 0.4745. Es mayor que 0.05 y <code class="docutils literal notranslate"><span class="pre">reject</span></code> es <code class="docutils literal notranslate"><span class="pre">False</span></code>. No hay una diferencia significativa.</p></li>
@@ -1373,7 +1379,7 @@ southeast southwest -2388.4741 0.0477 -4760.5096  -16.4386   True
 </section>
 </section>
 <section id="imputacion-en-python">
-<h1>Imputación en Python<a class="headerlink" href="#imputacion-en-python" title="Link to this heading">#</a></h1>
+<h2>Imputación en Python<a class="headerlink" href="#imputacion-en-python" title="Link to this heading">#</a></h2>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
@@ -1394,6 +1400,7 @@ dtype: int64
 </div>
 </div>
 <p>La salida del código anterior mostró que todas las columnas tienen un conteo de 0 valores faltantes, lo que confirma que el dataset está completo. Por lo tanto, no se requiere ningún proceso de imputación de datos.</p>
+</section>
 </section>
 
     <script type="text/x-thebe-config">
@@ -1427,22 +1434,13 @@ dtype: int64
                   
 <div class="prev-next-area">
     <a class="left-prev"
-       href="markdown.html"
+       href="intro.html"
        title="previous page">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">Markdown Files</p>
+        <p class="prev-next-title">Actividad #1: Análisis Exploratorio y Modelado de Costos de Seguros Médicos</p>
       </div>
-    </a>
-    <a class="right-next"
-       href="markdown-notebooks.html"
-       title="next page">
-      <div class="prev-next-info">
-        <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Notebooks with MyST Markdown</p>
-      </div>
-      <i class="fa-solid fa-angle-right"></i>
     </a>
 </div>
                 </footer>
@@ -1460,66 +1458,74 @@ dtype: int64
   </div>
   <nav class="bd-toc-nav page-toc">
     <ul class="visible nav section-nav flex-column">
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#">Fuente Dataset</a></li>
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#carga-y-exploracion">Carga y exploración</a><ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#importamos-la-base-de-datos">Importamos la base de datos</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#identificamos-las-primeras-y-ultimas-filas">Identificamos las primeras y ultimas filas</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#nombre-de-variables-y-tipos-de-datos">Nombre de variables y tipos de datos</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#datos-faltantes">Datos faltantes</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#valores-unicos">Valores unicos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#fuente-dataset">Fuente Dataset</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#librerias">Librerias</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#carga-y-exploracion">Carga y exploración</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#importamos-la-base-de-datos">Importamos la base de datos</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#identificamos-las-primeras-y-ultimas-filas">Identificamos las primeras y ultimas filas</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#nombre-de-variables-y-tipos-de-datos">Nombre de variables y tipos de datos</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#datos-faltantes">Datos faltantes</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#valores-unicos">Valores unicos</a></li>
 </ul>
 </li>
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#analisis-descriptivo-eda">Análisis descriptivo (EDA)</a><ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#resumen-de-varaibles-numericas">resumen de varaibles numericas</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretacion-de-los-resultados-numericos">Interpretación de los Resultados Numéricos</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#age-edad"><strong>Age (Edad)</strong></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#bmi-indice-de-masa-corporal"><strong>BMI (Índice de Masa Corporal)</strong></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#children-numero-de-hijos"><strong>Children (Número de Hijos)</strong></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#charges-cargos-del-seguro"><strong>Charges (Cargos del Seguro)</strong></a></li>
-</ul>
-</li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#resumen-de-variables-categoricas">Resumen de variables categóricas</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#distribucion-por-sexo"><strong>1. Distribución por Sexo</strong></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#distribucion-por-habito-de-fumar"><strong>2. Distribución por Hábito de Fumar</strong></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#distribucion-por-region"><strong>3. Distribución por Región</strong></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#histogramas-de-charges-age-bmi">Histogramas de charges, age, bmi.</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretacion-de-los-histogramas">Interpretación de los Histogramas</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#histograma-de-charges-cargos-del-seguro">1. Histograma de <code class="docutils literal notranslate"><span class="pre">charges</span></code> (Cargos del Seguro)</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#histograma-de-age-edad">2. Histograma de <code class="docutils literal notranslate"><span class="pre">age</span></code> (Edad)</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#histograma-de-bmi-indice-de-masa-corporal">3. Histograma de <code class="docutils literal notranslate"><span class="pre">bmi</span></code> (Índice de Masa Corporal)</a></li>
-</ul>
-</li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#boxplots-de-charges-por-sex-smoker-region">Boxplots de charges por sex, smoker, region.</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cargos-por-sexo-sex"><strong>1. Cargos por Sexo (<code class="docutils literal notranslate"><span class="pre">sex</span></code>)</strong></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cargos-por-habito-de-fumar-smoker"><strong>2. Cargos por Hábito de Fumar (<code class="docutils literal notranslate"><span class="pre">smoker</span></code>)</strong></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cargos-por-region-region"><strong>3. Cargos por Región (<code class="docutils literal notranslate"><span class="pre">region</span></code>)</strong></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#scatterplots-bmi-vs-charges-colorear-por-smoker-age-vs-charges">Scatterplots: bmi vs charges (colorear por smoker), age vs charges.</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretacion-del-grafico-de-dispersion">Interpretación del Gráfico de Dispersión</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#relacion-entre-bmi-y-charges">Relación entre BMI y Charges</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#el-impacto-de-fumar">El Impacto de Fumar</a></li>
-</ul>
-</li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#conclusion">Conclusión</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#relacion-entre-edad-age-y-los-costos-del-seguro-charges">Relación entre edad (Age) y los costos del seguro (Charges).</a></li>
-</ul>
-</li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id1"><strong>Conclusión</strong></a></li>
-</ul>
-</li>
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#contrastacion-de-hipotesis">Contrastación de hipótesis</a><ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#prueba-de-levene-necesaria-para-usar-t-test">Prueba de Levene (Necesaria para usar t-test)</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#diferencias-en-cargos-segun-habito-de-fumar-t-test">Diferencias en cargos según hábito de fumar (t-test)</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#diferencias-de-cargos-entre-regiones-anova-con-tukey">Diferencias de cargos entre regiones (ANOVA con Tukey)</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretacion-de-los-resultados">Interpretación de los Resultados</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#analisis-de-varianza-anova">Análisis de Varianza (ANOVA)</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prueba-post-hoc-de-tukey">Prueba Post-Hoc de Tukey</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#analisis-descriptivo-eda">Análisis descriptivo (EDA)</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#resumen-de-variables-numericas">resumen de variables numericas</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretacion-de-los-resultados-numericos">Interpretación de los Resultados Numéricos</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#age-edad"><strong>Age (Edad)</strong></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#bmi-indice-de-masa-corporal"><strong>BMI (Índice de Masa Corporal)</strong></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#children-numero-de-hijos"><strong>Children (Número de Hijos)</strong></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#charges-cargos-del-seguro"><strong>Charges (Cargos del Seguro)</strong></a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#imputacion-en-python">Imputación en Python</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#resumen-de-variables-categoricas">Resumen de variables categóricas</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#distribucion-por-sexo">Distribución por Sexo</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#distribucion-por-habito-de-fumar">Distribución por Hábito de Fumar</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#distribucion-por-region">Distribución por Región</a></li>
 </ul>
-
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#histogramas-de-charges-age-bmi">Histogramas de charges, age, bmi.</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretacion-de-los-histogramas">Interpretación de los Histogramas</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#histograma-de-charges-cargos-del-seguro">Histograma de <code class="docutils literal notranslate"><span class="pre">charges</span></code> (Cargos del Seguro)</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#histograma-de-age-edad">Histograma de <code class="docutils literal notranslate"><span class="pre">age</span></code> (Edad)</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#histograma-de-bmi-indice-de-masa-corporal">Histograma de <code class="docutils literal notranslate"><span class="pre">bmi</span></code> (Índice de Masa Corporal)</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#boxplots-de-charges-por-sex-smoker-region">Boxplots de charges por sex, smoker, region.</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#cargos-por-sexo-sex">Cargos por Sexo (<code class="docutils literal notranslate"><span class="pre">sex</span></code>)</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#cargos-por-habito-de-fumar-smoker">Cargos por Hábito de Fumar (<code class="docutils literal notranslate"><span class="pre">smoker</span></code>)**</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#cargos-por-region-region">Cargos por Región (<code class="docutils literal notranslate"><span class="pre">region</span></code>)**</a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scatterplots-bmi-vs-charges-colorear-por-smoker-age-vs-charges">Scatterplots: bmi vs charges (colorear por smoker), age vs charges.</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretacion-del-grafico-de-dispersion">Interpretación del Gráfico de Dispersión</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#relacion-entre-bmi-y-charges">Relación entre BMI y Charges</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#el-impacto-de-fumar">El Impacto de Fumar</a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conclusion">Conclusión</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#relacion-entre-edad-age-y-los-costos-del-seguro-charges">Relación entre edad (Age) y los costos del seguro (Charges).</a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id1"><strong>Conclusión</strong></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#contrastacion-de-hipotesis">Contrastación de hipótesis</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prueba-de-levene-necesaria-para-usar-t-test">Prueba de Levene (Necesaria para usar t-test)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#diferencias-en-cargos-segun-habito-de-fumar-t-test">Diferencias en cargos según hábito de fumar (t-test)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#diferencias-de-cargos-entre-regiones-anova-con-tukey">Diferencias de cargos entre regiones (ANOVA con Tukey)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretacion-de-los-resultados">Interpretación de los Resultados</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#analisis-de-varianza-anova">Análisis de Varianza (ANOVA)</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#prueba-post-hoc-de-tukey">Prueba Post-Hoc de Tukey</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#imputacion-en-python">Imputación en Python</a></li>
+</ul>
   </nav></div>
 
 </div></div>
