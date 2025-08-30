@@ -390,10 +390,10 @@ document.write(`
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#analisis-descriptivo-eda">Análisis descriptivo (EDA)</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#resumen-de-variables-numericas">resumen de variables numericas</a><ul class="nav section-nav flex-column">
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretacion-de-los-resultados-numericos">Interpretación de los Resultados Numéricos</a><ul class="nav section-nav flex-column">
-<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#age-edad"><strong>Age (Edad)</strong></a></li>
-<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#bmi-indice-de-masa-corporal"><strong>BMI (Índice de Masa Corporal)</strong></a></li>
-<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#children-numero-de-hijos"><strong>Children (Número de Hijos)</strong></a></li>
-<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#charges-cargos-del-seguro"><strong>Charges (Cargos del Seguro)</strong></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#age-edad">Age (Edad)</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#bmi-indice-de-masa-corporal">BMI (Índice de Masa Corporal)</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#children-numero-de-hijos">Children (Número de Hijos)</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#charges-cargos-del-seguro">Charges (Cargos del Seguro)</a></li>
 </ul>
 </li>
 </ul>
@@ -429,7 +429,7 @@ document.write(`
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#relacion-entre-edad-age-y-los-costos-del-seguro-charges">Relación entre edad (Age) y los costos del seguro (Charges).</a></li>
 </ul>
 </li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id1"><strong>Conclusión</strong></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id1">Conclusión</a></li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#contrastacion-de-hipotesis">Contrastación de hipótesis</a><ul class="nav section-nav flex-column">
@@ -845,7 +845,7 @@ dtype: int64
 <h4>Interpretación de los Resultados Numéricos<a class="headerlink" href="#interpretacion-de-los-resultados-numericos" title="Link to this heading">#</a></h4>
 <p>La tabla muestra las estadísticas descriptivas clave para las variables numéricas de tu dataset. A continuación, se detalla la interpretación de cada una de ellas:</p>
 <section id="age-edad">
-<h5><strong>Age (Edad)</strong><a class="headerlink" href="#age-edad" title="Link to this heading">#</a></h5>
+<h5>Age (Edad)<a class="headerlink" href="#age-edad" title="Link to this heading">#</a></h5>
 <ul class="simple">
 <li><p><strong>Media (mean):</strong> La edad promedio en el dataset es de aproximadamente <strong>39.2 años</strong>.</p></li>
 <li><p><strong>Mediana (median):</strong> La mediana es <strong>39 años</strong>. Dado que la media y la mediana son muy cercanas, esto sugiere que la distribución de la edad es bastante <strong>simétrica</strong>, sin la presencia de valores extremos (outliers) que la sesguen significativamente.</p></li>
@@ -855,7 +855,7 @@ dtype: int64
 </ul>
 </section>
 <section id="bmi-indice-de-masa-corporal">
-<h5><strong>BMI (Índice de Masa Corporal)</strong><a class="headerlink" href="#bmi-indice-de-masa-corporal" title="Link to this heading">#</a></h5>
+<h5>BMI (Índice de Masa Corporal)<a class="headerlink" href="#bmi-indice-de-masa-corporal" title="Link to this heading">#</a></h5>
 <ul class="simple">
 <li><p><strong>Media (mean):</strong> El BMI promedio es de aproximadamente <strong>30.66</strong>.</p></li>
 <li><p><strong>Mediana (median):</strong> La mediana es <strong>30.40</strong>.</p></li>
@@ -866,9 +866,9 @@ dtype: int64
 </ul>
 </section>
 <section id="children-numero-de-hijos">
-<h5><strong>Children (Número de Hijos)</strong><a class="headerlink" href="#children-numero-de-hijos" title="Link to this heading">#</a></h5>
+<h5>Children (Número de Hijos)<a class="headerlink" href="#children-numero-de-hijos" title="Link to this heading">#</a></h5>
 <ul class="simple">
-<li><p><strong>Media (mean):</strong> El número promedio de hijos es de aproximadamente <strong>1.09</strong>. Esto indica que la mayoría de los individuos tienen uno o ningún hijo, ya que es una variable discreta.</p></li>
+<li><p><strong>Media (mean)</strong>: El número promedio de hijos es de aproximadamente <strong>1.09</strong>. Esto indica que la mayoría de los individuos tienen uno o ningún hijo, ya que es una variable discreta.</p></li>
 <li><p><strong>Mediana (median):</strong> La mediana es <strong>1.0</strong>.</p></li>
 <li><p><strong>Desviación estándar (std):</strong> La desviación estándar de <strong>1.21</strong> indica que hay una variabilidad considerable en el número de hijos.</p></li>
 <li><p><strong>Mínimo (min):</strong> Hay individuos sin hijos (<strong>0</strong>).</p></li>
@@ -876,7 +876,7 @@ dtype: int64
 </ul>
 </section>
 <section id="charges-cargos-del-seguro">
-<h5><strong>Charges (Cargos del Seguro)</strong><a class="headerlink" href="#charges-cargos-del-seguro" title="Link to this heading">#</a></h5>
+<h5>Charges (Cargos del Seguro)<a class="headerlink" href="#charges-cargos-del-seguro" title="Link to this heading">#</a></h5>
 <ul class="simple">
 <li><p><strong>Media (mean):</strong> El costo promedio del seguro es de aproximadamente <strong>$13,270.42</strong>.</p></li>
 <li><p><strong>Mediana (median):</strong> La mediana es de <strong>$9,382.03</strong>.</p></li>
@@ -1239,7 +1239,7 @@ c:\Users\johan\miniconda3\envs\ml_venv\lib\site-packages\seaborn\_oldcore.py:111
 </section>
 </section>
 <section id="id1">
-<h3><strong>Conclusión</strong><a class="headerlink" href="#id1" title="Link to this heading">#</a></h3>
+<h3>Conclusión<a class="headerlink" href="#id1" title="Link to this heading">#</a></h3>
 <p>El diagrama de dispersión confirma una <strong>relación positiva entre la edad y los costos del seguro</strong>. Sin embargo, también revela que esta relación es más compleja de lo que parece, ya que la población se divide en distintos grupos con diferentes niveles de costos. La <strong>edad parece ser un factor que incrementa el costo dentro de cada grupo de riesgo</strong>, pero el nivel de riesgo en sí (alto vs. bajo) parece estar definido por otra variable, muy probablemente el hábito de fumar.</p>
 </section>
 </section>
@@ -1471,10 +1471,10 @@ dtype: int64
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#analisis-descriptivo-eda">Análisis descriptivo (EDA)</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#resumen-de-variables-numericas">resumen de variables numericas</a><ul class="nav section-nav flex-column">
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretacion-de-los-resultados-numericos">Interpretación de los Resultados Numéricos</a><ul class="nav section-nav flex-column">
-<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#age-edad"><strong>Age (Edad)</strong></a></li>
-<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#bmi-indice-de-masa-corporal"><strong>BMI (Índice de Masa Corporal)</strong></a></li>
-<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#children-numero-de-hijos"><strong>Children (Número de Hijos)</strong></a></li>
-<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#charges-cargos-del-seguro"><strong>Charges (Cargos del Seguro)</strong></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#age-edad">Age (Edad)</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#bmi-indice-de-masa-corporal">BMI (Índice de Masa Corporal)</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#children-numero-de-hijos">Children (Número de Hijos)</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#charges-cargos-del-seguro">Charges (Cargos del Seguro)</a></li>
 </ul>
 </li>
 </ul>
@@ -1510,7 +1510,7 @@ dtype: int64
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#relacion-entre-edad-age-y-los-costos-del-seguro-charges">Relación entre edad (Age) y los costos del seguro (Charges).</a></li>
 </ul>
 </li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id1"><strong>Conclusión</strong></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id1">Conclusión</a></li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#contrastacion-de-hipotesis">Contrastación de hipótesis</a><ul class="nav section-nav flex-column">
